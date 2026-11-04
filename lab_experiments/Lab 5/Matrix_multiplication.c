@@ -72,7 +72,3 @@ int main() {
 
     return 0;
 }
-
-// End of program
-/// This program multiplies two matrices using separate functions for input, multiplication, and display.
-/// It first checks if the multiplication is possible based on the dimensions provided by the user.

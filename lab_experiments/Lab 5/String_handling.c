@@ -1,8 +1,9 @@
-//String handling: 
+////String handling: 
 //a.  function to reverse the string in reverse and display it. (Strings) 
 //b.  function to concatenate the two strings without using strcat. (Strings) 
 //c.  function to find the length of the string. 
 #include <stdio.h>
+#include <string.h>
 
 // Function to reverse a string
 void reverseString(char s[]) {
@@ -72,7 +73,3 @@ int main() {
 
     return 0;
 }
-// End of program
-/// This program includes functions to reverse a string, concatenate two strings without using strcat,
-/// and find the length of a string. It prompts the user for input and displays the results accordingly.
-// End of code
